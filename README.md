@@ -11,6 +11,7 @@
 <img src="https://komarev.com/ghpvc/?username=Manasa-L-Hegde&label=Profile%20Views&color=2EA3F2&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/Manasa-L-Hegde?label=Followers&style=for-the-badge&color=2EA3F2" alt="Followers" />
 
+
 </div>
 
 <br/>
