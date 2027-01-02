@@ -1,30 +1,34 @@
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=26&pause=1000&color=2EA3F2&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Manasa+L+Hegde+%F0%9F%91%8B;Final-Year+ISE+Student+%40+DBIT;Data+Analyst+%2F+ML+Engineer;%2A+SDE+Trainee+%20+Commonwealth+Bank+of+Australia" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=25&pause=1000&color=2EA3F2&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Manasa+L+Hegde+%F0%9F%91%8B;Software+Development+%7C+AI+%26+Machine+Learning;Python+%7C+SQL+%7C+AWS+%7C+Applied+AI" alt="Typing SVG" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/manasa-l-hegde"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://manasa-l-hegde.github.io/Manasa-L-Hegde-portfolio/"><img src="https://img.shields.io/badge/Portfolio-2EA3F2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/manasa-l-hegde">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://manasa-l-hegde.github.io/Manasa-L-Hegde-portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-2EA3F2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="mailto:manasalshegde@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=Manasa-L-Hegde&label=Profile%20Views&color=2EA3F2&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Manasa-L-Hegde?label=Followers&style=for-the-badge&color=2EA3F2" alt="Followers" />
-
+<img src="https://komarev.com/ghpvc/?username=Manasa-L-Hegde&label=Profile%20Views&color=2EA3F2&style=for-the-badge" />
 
 </div>
 
-<br/>
+---
 
-## 👩‍💻 About Me
+## 👋 About Me
 
-- 🎓 Final-year **B.E. Information Science & Engineering**, Don Bosco Institute of Technology, Bengaluru (VTU) — **CGPA 9.14**
-- 💼 **Software Developer Trainee ** @ Commonwealth Bank of Australia (via Teamlease NAPS)
-- 🎯 Targeting **Data Analyst** & **ML Engineer** roles 
-- 🏆 Top 1.7% — IBM BoB Hackathon (95/5,628) &nbsp;|&nbsp; Top 6.5% — HackerRank Orchestrate AI Agent Hackathon
-- 🌱 Learning roadmap: `Excel → SQL → Power BI → Python → Statistics → ML`
-
-<br/>
+- 🎓 B.E. Information Science & Engineering student at **Don Bosco Institute of Technology, Bengaluru (VTU)**.
+- 💼 **Software Developer Trainee** at Commonwealth Bank of Australia (via TeamLease NAPS).
+- 🤖 Interested in building practical solutions across **AI/ML, Generative AI, Python development and software engineering**.
+- 🏆 **Top 1.7%** at IBM Bob Hackathon — ranked 95 out of 5,628 participants.
+- 🏆 **Top 6.5%** at HackerRank Orchestrate AI Agent Hackathon.
+- 🌱 Exploring machine learning, cloud technologies and end-to-end application development.
 
 ## 🧰 Tech Stack
 
@@ -32,19 +36,18 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AI ML](https://img.shields.io/badge/AI%20%26%20ML-6A5ACD?style=for-the-badge)
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
-
-<br/>
 
 ## 🚀 Featured Projects
 
@@ -52,142 +55,126 @@
 <tr>
 <td width="50%">
 
-### 🚌 [Bengaluru Commute Decision Tool](https://github.com/Manasa-L-Hegde/bengaluru-commute-decision-tool.git)
-RandomForest-powered route risk predictor for Bengaluru commutes — **R² = 0.97**. Built for Google Cloud's Gen AI Academy APAC.
+### 🌾 [Krishi Sahayak](https://github.com/Manasa-L-Hegde/Krishi-Sahayak)
 
-`BigQuery` `RAPIDS cuDF` `Open-Meteo API` `Streamlit`
+AI-powered agriculture advisory platform combining ML-based crop recommendations with a multilingual farmer-support assistant.
 
-</td>
-<td width="50%">
-
-### 🌫️ [AirGuard AI](https://github.com/Manasa-L-Hegde/airguard-ai.git)
-Multimodal urban pollution detection platform, built for Hack2Skill's "Build with AI: Code for Communities".
-
-`DBSCAN` `RandomForest` `Gemini API` `Gradio`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🏟️ [StadiumSense AI](https://github.com/Manasa-L-Hegde/StadiumSense-AI.git)
-GenAI-powered smart stadium platform for the FIFA World Cup 2026 theme — scored **87.53/100**.
-
-`GenAI` `Gradio` `Gemini API` `DBSCAN`
+`Python` `FastAPI` `PyTorch` `FAISS` `GenAI`
 
 </td>
 <td width="50%">
 
-### 🗣️ [DevFlow AI](https://github.com/Manasa-L-Hegde/DevFlow-AI.git)
-Natural language → SQL assistant — **Top 1.7%**, ranked 95th of 5,628 at the IBM BoB Hackathon.
+### 🌫️ [AirGuard AI](https://github.com/Manasa-L-Hegde/airguard-ai)
 
-`Groq` `LLaMA` `Streamlit`
+Urban air-quality intelligence platform for analysing pollution patterns and identifying pollution hotspots.
+
+`Python` `DBSCAN` `Random Forest` `Gemini API` `Gradio`
 
 </td>
 </tr>
+
 <tr>
 <td width="50%">
 
-### 🌆 [Urban Heat Island Mapping](https://github.com/Manasa-L-Hegde/Urban_Heat_Island.git)
-Hyperlocal, ward-level heat-risk mapping system for Bengaluru, built for Code Carnage 2.0 .
+### 🗣️ [DevFlow AI](https://github.com/Manasa-L-Hegde/DevFlow-AI)
 
-`scikit-learn` `Pandas` `Folium` `Streamlit`
+Natural-language-to-SQL assistant developed during the IBM Bob Hackathon. Ranked **95th out of 5,628** participants.
+
+`Python` `Groq` `LLaMA` `Streamlit` `Plotly`
 
 </td>
 <td width="50%">
 
-### 🍃 [Carbon Footprint Awareness Platform](https://github.com/Manasa-L-Hegde/AI-powered-Carbon-Footprint-Awareness-Platform.git)
-Sustainability tracking platform using GenAI prompts, built for Hack2Skill Challenge 3.
+### 🏟️ [StadiumSense AI](https://github.com/Manasa-L-Hegde/StadiumSense-AI)
 
-`Python` `GenAI`
+GenAI-powered smart stadium solution developed around the FIFA World Cup 2026 theme. Scored **87.53/100**.
+
+`GenAI` `Python` `Gradio` `Gemini API`
 
 </td>
 </tr>
+
 <tr>
 <td width="50%">
 
-### 🌾 [Krishi Sahayak](https://github.com/Manasa-L-Hegde/Krishi-Sahayak.git)
-Multi-layer agriculture advisory platform — crop recommendation (ML), yield/price forecasting (DL), and a multilingual RAG farmer advisory chatbot (GenAI). Major/capstone project, deployed on Azure.
+### 🚌 [Bengaluru Commute Decision Tool](https://github.com/Manasa-L-Hegde/bengaluru-commute-decision-tool)
 
-`FastAPI` `PyTorch` `FAISS` `Azure`
+Data-driven route risk prediction project developed for Google Cloud's Gen AI Academy APAC.
+
+`Python` `BigQuery` `RAPIDS cuDF` `Streamlit`
 
 </td>
 <td width="50%">
 
-### 🏨 [Hotel Booking & Dynamic Pricing](https://github.com/Manasa-L-Hegde/hotel-booking-dynamic-pricing.git)
-Modern hotel reservation and dynamic pricing system with demand-based pricing logic.
+### 🌆 [Urban Heat Island Mapping](https://github.com/Manasa-L-Hegde/Urban_Heat_Island)
 
-`React` `FastAPI` `PostgreSQL` `Scikit-Learn`
+Ward-level urban heat-risk mapping for Bengaluru, developed for Code Carnage 2.0.
+
+`Python` `Pandas` `Folium` `Streamlit`
 
 </td>
 </tr>
+
 <tr>
 <td width="50%">
 
-### ⚖️ [Nyaya Sahayak](https://github.com/Manasa-L-Hegde/Nyaya_Sahayak.git)
-Context-aware AI legal assistant for India — classifies legal issues, triages safety emergencies with instant helplines, and delivers bilingual (English/Hindi) guidance.
+### 🍃 [Carbon Footprint Platform](https://github.com/Manasa-L-Hegde/AI-powered-Carbon-Footprint-Awareness-Platform)
 
-`Next.js` `TypeScript` `Gemini API` `Tailwind`
+Sustainability-focused platform developed for Hack2Skill Challenge 3.
+
+`React` `Vite` `Tailwind CSS` `Chart.js`
 
 </td>
 <td width="50%">
 
-### ⭐ [ReviewSense](https://github.com/Manasa-L-Hegde/ReviewSense.git)
-Classifies restaurant reviews as positive or negative using TF-IDF vectorization and a Multinomial Naive Bayes classifier.
+### 🏨 [Hotel Booking & Dynamic Pricing](https://github.com/Manasa-L-Hegde/hotel-booking-dynamic-pricing)
 
-`Python` `scikit-learn` `NLP`
+Hotel reservation application with demand-based dynamic pricing functionality.
+
+`React` `FastAPI` `PostgreSQL` `scikit-learn`
 
 </td>
 </tr>
 </table>
 
-<br/>
-
 ## 📁 More Projects
 
-- 📊 **[IPL Data Analysis Dashboard (Excel)](https://github.com/Manasa-L-Hegde/IPL-Data-Analysis-Dashboard-Excel.git)** — Interactive dashboard with pivot tables, charts, and slicers analyzing IPL team performance and match trends (2008–2022).
-- 📚 **[AI Study Assistant](https://github.com/Manasa-L-Hegde/AI-Study-Assistant.git)** — Streamlit app that turns any topic into explanations, notes, and quiz questions using AI.
-- 🎫 **[Support Triage Agent](https://github.com/Manasa-L-Hegde/Support_Triage_Agent.git)** — Deterministic, corpus-grounded support triage system with request classification, risk-based escalation, and retrieval-based response generation.
+- ⚖️ [Nyaya Sahayak](https://github.com/Manasa-L-Hegde/Nyaya_Sahayak) — Context-aware AI legal assistance platform for India.
+- ⭐ [ReviewSense](https://github.com/Manasa-L-Hegde/ReviewSense) — Restaurant review sentiment classification using TF-IDF and Naive Bayes.
+- 📚 [AI Study Assistant](https://github.com/Manasa-L-Hegde/AI-Study-Assistant) — AI-powered explanations, notes and quiz generation.
+- 📊 [IPL Data Analysis Dashboard](https://github.com/Manasa-L-Hegde/IPL-Data-Analysis-Dashboard-Excel) — Interactive Excel dashboard exploring IPL trends.
+- 🎫 [Support Triage Agent](https://github.com/Manasa-L-Hegde/Support_Triage_Agent) — Support request classification and risk-based escalation.
 
-<br/>
+## 📜 Certifications & Learning
 
-## 📜 Certifications
+- Google Cloud Skills Boost — Diamond League
+- AWS Cloud Practitioner Essentials
+- Google Cloud Data Analytics Certificate
+- HackerRank SQL Intermediate
+- Gemini Certified University Student
 
-- ✅ Google Cloud Skills Boost — **Diamond League** (verified)
-- ✅ AWS Cloud Practitioner Essentials
-- ✅ Google Cloud Data Analytics Certificate
-- ✅ HackerRank SQL Intermediate Certificate
-- ✅ Gemini Certified University Student
-
-<br/>
-
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Manasa-L-Hegde&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Manasa-L-Hegde&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Manasa-L-Hegde/Manasa-L-Hegde/output/github-contribution-grid-snake.svg" alt="snake" />
-</div>
-
-<br/>
-
+---
 
 <div align="center">
 
 ### 📫 Let's Connect
 
-<a href="https://www.linkedin.com/in/manasa-l-hegde"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://manasa-l-hegde.github.io/Manasa-L-Hegde-portfolio/"><img src="https://img.shields.io/badge/Portfolio-2EA3F2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="manasalshegde@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/manasa-l-hegde">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://manasa-l-hegde.github.io/Manasa-L-Hegde-portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-2EA3F2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="mailto:manasalshegde@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
